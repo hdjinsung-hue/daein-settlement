@@ -1,12 +1,12 @@
-const CACHE_NAME = 'daein-settlement-v1-2-webthreads1';
+const CACHE_NAME = 'daein-settlement-v1-3-injury-assist';
 const CORE = [
   './',
   './index.html',
-  './manifest.json?v=1.2-fault',
-  './icon-192.png?v=1.2-fault',
-  './icon-512.png?v=1.2-fault',
-  './apple-touch-icon.png?v=1.2-fault',
-  './favicon-32.png?v=1.2-fault'
+  './manifest.json?v=1.3',
+  './icon-192.png?v=1.3',
+  './icon-512.png?v=1.3',
+  './apple-touch-icon.png?v=1.3',
+  './favicon-32.png?v=1.3'
 ];
 
 self.addEventListener('install', event => {
